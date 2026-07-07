@@ -1,0 +1,121 @@
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf7;
+  color: #2f2f2f;
+  line-height: 1.6;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #b22222, #8b0000);
+  color: white;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand-mark {
+  font-size: 2rem;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.main-nav a,
+.site-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.page-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+}
+
+.hero {
+  background: linear-gradient(135deg, rgba(178,34,34,0.9), rgba(0,0,0,0.7));
+  background-size: cover;
+  background-position: center;
+  color: white;
+  border-radius: 20px;
+  padding: 60px 30px;
+  margin-bottom: 30px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 16px;
+  background: #b22222;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin: 20px 0;
+}
+
+.produto {
+  border: 1px solid #e6d8d1;
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.produto-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.produto button {
+  margin-top: 10px;
+  border: none;
+  padding: 8px 12px;
+  background: #2e8b57;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.site-footer {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
